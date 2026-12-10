@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fatma Kmiha - Computer Engineering Student & Junior Full Stack Developer Portfolio">
+    <title>Fatma Kmiha | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo" aria-label="Fatma Kmiha">
+                <img src="assets/logo.png" alt="FK" class="nav-logo-img">
+            </a>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link" data-i18n="nav.home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-i18n="nav.about">About</a></li>
+                <li><a href="#skills" class="nav-link" data-i18n="nav.skills">Skills</a></li>
+                <li><a href="#projects" class="nav-link" data-i18n="nav.projects">Projects</a></li>
+                <li><a href="#education" class="nav-link" data-i18n="nav.education">Education</a></li>
+                <li><a href="#experience" class="nav-link" data-i18n="nav.experience">Experience</a></li>
+                <li><a href="#certificates" class="nav-link" data-i18n="nav.certificates">Certificates</a></li>
+                <li><a href="#quiz" class="nav-link" data-i18n="nav.quiz">Quiz</a></li>
+                <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="language-toggle" role="group" aria-label="Language" data-i18n-aria-label="common.language">
+                    <button type="button" class="language-btn" data-lang="fr">FR</button>
+                    <button type="button" class="language-btn active" data-lang="en">EN</button>
+                </div>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" data-i18n-aria-label="common.toggleTheme">
+                    <span class="sun-icon">☀️</span>
+                    <span class="moon-icon">🌙</span>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu" data-i18n-aria-label="common.toggleMenu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <p class="hero-greeting" data-i18n="hero.greeting">Hi, I'm</p>
+                <h1 class="hero-name">Fatma Kmiha</h1>
+                <h2 class="hero-title" data-i18n="hero.title">Computer Engineering Student & Junior Developer</h2>
+                <p class="hero-description" data-i18n="hero.description">
+                    Engineering student in Computer Engineering, specializing in Information Systems Development. 
+                    Passionate about Web Development, Mobile Applications, and Full Stack Development.
+                </p>
+                <div class="hero-buttons">
+                    <a href="assets/cv.pdf" class="btn btn-primary" download data-i18n="hero.downloadCv">Download CV</a>
+                    <a href="#contact" class="btn btn-secondary" data-i18n="hero.contactMe">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="profile-gallery">
+                    <div class="profile-placeholder">
+                        <img src="assets/profile1.jpeg" alt="Fatma Kmiha" class="profile-img">
+                        <span class="profile-badge">2026</span>
+                        <div class="profile-overlay">
+                            <span data-i18n="hero.profileCaption">Computer Engineering Student</span>
+                        </div>
+                    </div>
+                    <div class="profile-minis">
+                        <div class="profile-mini profile-mini-1">
+                            <img src="assets/profile3.jpeg" alt="Fatma Kmiha" class="profile-img">
+                            <span class="profile-mini-label">02</span>
+                        </div>
+                        <div class="profile-mini profile-mini-2">
+                            <img src="assets/profile4.jpeg" alt="Fatma Kmiha" class="profile-img">
+                            <span class="profile-mini-label">03</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-decoration">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="about.title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p data-i18n="about.p1">
+                        I am a Computer Engineering student at the International Institute of Technology (IIT), 
+                        holding a Bachelor's degree in Information Technology with a specialization in Information Systems Development from ISET Sfax.
+                    </p>
+                    <p data-i18n="about.p2">
+                        My academic journey has equipped me with a strong foundation in programming, software development, 
+                        and system design. I am deeply passionate about technology and continuously expanding my knowledge 
+                        in various domains including Web Development, Mobile Application Development, Full Stack Development, 
+                        UI/UX Design, Power BI, Big Data, and Artificial Intelligence.
+                    </p>
+                    <p data-i18n="about.p3">
+                        Currently, I am actively seeking an internship opportunity to apply my technical skills in a real-world 
+                        environment, gain professional experience, and contribute to innovative projects while learning from experienced professionals.
+                    </p>
+                </div>
+                <div class="about-interests">
+                    <h3 data-i18n="about.interestsTitle">Areas of Interest</h3>
+                    <div class="interests-grid">
+                        <div class="interest-card">
+                            <span class="interest-icon">💻</span>
+                            <p data-i18n="interests.web">Web Development</p>
+                        </div>
+                        <div class="interest-card">
+                            <span class="interest-icon">📱</span>
+                            <p data-i18n="interests.mobile">Mobile Development</p>
+                        </div>
+                        <div class="interest-card">
+                            <span class="interest-icon">🎨</span>
+                            <p data-i18n="interests.uiux">UI/UX Design</p>
+                        </div>
+                        <div class="interest-card">
+                            <span class="interest-icon">📊</span>
+                            <p data-i18n="interests.powerbi">Power BI & Big Data</p>
+                        </div>
+                        <div class="interest-card">
+                            <span class="interest-icon">🤖</span>
+                            <p data-i18n="interests.ai">AI & Automation</p>
+                        </div>
+                        <div class="interest-card">
+                            <span class="interest-icon">🔧</span>
+                            <p data-i18n="interests.fullstack">Full Stack Dev</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title" data-i18n="skills.title">Technical Skills</h2>
+            <div class="skills-grid">
+                <!-- Programming Languages -->
+                <div class="skill-category">
+                    <h3 class="category-title" data-i18n="skills.programmingLanguages">Programming Languages</h3>
+                    <div class="skills-list">
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">Java</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">C</span>
+                        <span class="skill-tag">C#</span>
+                        <span class="skill-tag">PHP</span>
+                        <span class="skill-tag">PL/SQL</span>
+                    </div>
+                </div>
+
+                <!-- Web Development -->
+                <div class="skill-category">
+                    <h3 class="category-title" data-i18n="skills.webDevelopment">Web Development</h3>
+                    <div class="skills-list">
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                        <span class="skill-tag">JavaScript</span>
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">Next.js</span>
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">PHP</span>
+                    </div>
+                </div>
+
+                <!-- Mobile Development -->
+                <div class="skill-category">
+                    <h3 class="category-title" data-i18n="skills.mobileDevelopment">Mobile Development</h3>
+                    <div class="skills-list">
+                        <span class="skill-tag">React Native</span>
+                        <span class="skill-tag">Flutter</span>
+                        <span class="skill-tag">Android Development</span>
+                    </div>
+                </div>
+
+                <!-- Databases and Data -->
+                <div class="skill-category">
+                    <h3 class="category-title" data-i18n="skills.databases">Databases & Data</h3>
+                    <div class="skills-list">
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">Firebase</span>
+                        <span class="skill-tag">Power BI</span>
+                        <span class="skill-tag">Big Data</span>
+                    </div>
+                </div>
+
+                <!-- Tools and Design -->
+                <div class="skill-category">
+                    <h3 class="category-title" data-i18n="skills.tools">Tools & Design</h3>
+                    <div class="skills-list">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">Figma</span>
+                        <span class="skill-tag">VS Code</span>
+                        <span class="skill-tag">Android Studio</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="projects.title">Projects</h2>
+            <div class="projects-grid">
+                <!-- Travel Agency -->
+                <a class="project-card" href="projects/detail.html?project=travel-agency">
+                    <div class="project-image">
+                        <div class="project-placeholder">✈️</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title" data-i18n="projects.travelAgencyTitle">Travel Agency</h3>
+                        <p class="project-description" data-i18n="projects.travelAgencyDescription">
+                            Mobile travel management app for searching, comparing and booking hotels and personalized travel offers, with advanced filtering, admin dashboard, real-time sync and Firebase authentication.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">Material Design</span>
+                        </div>
+                        <span class="project-link" data-i18n="projects.viewProject">View Project →</span>
+                    </div>
+                </a>
+
+                <!-- MemoryCraft -->
+                <a class="project-card" href="projects/detail.html?project=memorycraft">
+                    <div class="project-image">
+                        <div class="project-placeholder">🥽</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title" data-i18n="projects.memoryCraftTitle">MemoryCraft</h3>
+                        <p class="project-description" data-i18n="projects.memoryCraftDescription">
+                            Immersive VR 4D memories platform showcase site presenting a concept for capturing and replaying memories in virtual reality: 360° films, binaural sound and 4D immersion, built with React.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                        </div>
+                        <span class="project-link" data-i18n="projects.viewProject">View Project →</span>
+                    </div>
+                </a>
+
+                <!-- Wedding App -->
+                <a class="project-card" href="projects/detail.html?project=wedding-app">
+                    <div class="project-image">
+                        <div class="project-placeholder">💒</div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title" data-i18n="projects.weddingTitle">Wedding App</h3>
+                        <p class="project-description" data-i18n="projects.weddingDescription">
+                            Web platform for wedding planning and organization: guest management, attendance list, tasks, timeline, data dashboard and chatbot, built with React.js, Next.js, MySQL, Bootstrap and Django.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React.js</span>
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">Bootstrap</span>
+                            <span class="tech-tag">Django</span>
+                        </div>
+                        <span class="project-link" data-i18n="projects.viewProject">View Project →</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title" data-i18n="education.title">Education</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title" data-i18n="education.engineeringTitle">Engineering Degree in Computer Engineering</h3>
+                        <p class="timeline-institution" data-i18n="education.engineeringInstitution">International Institute of Technology (IIT)</p>
+                        <p class="timeline-date" data-i18n="education.engineeringDate">2026 – Present</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title" data-i18n="education.bachelorTitle">Bachelor's Degree in Information Technology</h3>
+                        <p class="timeline-institution" data-i18n="education.bachelorInstitution">Information Systems Development – ISET Sfax</p>
+                        <p class="timeline-date" data-i18n="education.bachelorDate">Completed</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title" data-i18n="education.bacTitle">Baccalaureate in Mathematics</h3>
+                        <p class="timeline-institution" data-i18n="education.bacInstitution">High School</p>
+                        <p class="timeline-date">2023</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="experience.title">Professional Experience</h2>
+            <div class="experience-grid">
+                <a class="experience-card" href="experiences/detail.html?stage=karray">
+                    <div class="experience-header">
+                        <h3 class="experience-title" data-i18n="experience.karrayTitle">Mobile Developer (Final-Year Project Internship)</h3>
+                        <p class="experience-company">KARRAY GROUP</p>
+                    </div>
+                    <p class="experience-date" data-i18n="experience.karrayDate">January 2026 – May 2026</p>
+                    <p class="experience-description" data-i18n="experience.karrayBullet1">
+                        Designed and developed the TQM Performance mobile application, providing access to quality management features including audit, corrective actions, alerts, agenda, and dashboards, with offline mode integration.
+                    </p>
+                    <p class="experience-description" data-i18n="experience.karrayBullet2">
+                        Technologies used: React Native, REST API, AsyncStorage, reverse engineering, Agile methodology (XP).
+                    </p>
+                    <div class="experience-tech">
+                        <span class="tech-tag">React Native</span>
+                        <span class="tech-tag">REST API</span>
+                        <span class="tech-tag">AsyncStorage</span>
+                        <span class="tech-tag">Agile (XP)</span>
+                    </div>
+                    <span class="experience-more" data-i18n="experience.viewDetails">View Details →</span>
+                </a>
+
+                <a class="experience-card" href="experiences/detail.html?stage=3t-mobile">
+                    <div class="experience-header">
+                        <h3 class="experience-title" data-i18n="experience.mobileTitle">Mobile Development Internship</h3>
+                        <p class="experience-company">3T</p>
+                    </div>
+                    <p class="experience-date" data-i18n="experience.mobileDate">January 2025 – February 2025</p>
+                    <p class="experience-description" data-i18n="experience.mobileBullet">
+                        Designed a mobile application serving as an optimized gateway to the agency website, with a complete mobile interface and secure authentication system integration.
+                    </p>
+                    <div class="experience-tech">
+                        <span class="tech-tag">React Native CLI</span>
+                        <span class="tech-tag">Firebase Authentication</span>
+                        <span class="tech-tag">Firestore</span>
+                        <span class="tech-tag">EmailJS</span>
+                    </div>
+                    <span class="experience-more" data-i18n="experience.viewDetails">View Details →</span>
+                </a>
+
+                <a class="experience-card" href="experiences/detail.html?stage=3t-web">
+                    <div class="experience-header">
+                        <h3 class="experience-title" data-i18n="experience.webTitle">Web Development Internship</h3>
+                        <p class="experience-company">3T</p>
+                    </div>
+                    <p class="experience-date" data-i18n="experience.webDate">January 2024 – February 2024</p>
+                    <p class="experience-description" data-i18n="experience.webBullet">
+                        Created a static presentation website for a student association with HTML, CSS, and PHP.
+                    </p>
+                    <div class="experience-tech">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">PHP</span>
+                    </div>
+                    <span class="experience-more" data-i18n="experience.viewDetails">View Details →</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title" data-i18n="certificates.title">Certificates & Workshops</h2>
+            <div class="certificates-grid">
+                <div class="certificate-card">
+                    <div class="certificate-icon">📜</div>
+                    <h3 class="certificate-title" data-i18n="certificates.responsive">Responsive Web Design</h3>
+                    <p class="certificate-issuer">freeCodeCamp</p>
+                </div>
+                <div class="certificate-card">
+                    <div class="certificate-icon">📜</div>
+                    <h3 class="certificate-title" data-i18n="certificates.jsAlgorithms">JavaScript Algorithms and Data Structures</h3>
+                    <p class="certificate-issuer">freeCodeCamp</p>
+                </div>
+                <div class="certificate-card">
+                    <div class="certificate-icon">📜</div>
+                    <h3 class="certificate-title" data-i18n="certificates.pythonPowerBI">Python and Power BI</h3>
+                    <p class="certificate-issuer">Athena Global</p>
+                </div>
+                <div class="certificate-card">
+                    <div class="certificate-icon">📜</div>
+                    <h3 class="certificate-title" data-i18n="certificates.powerBI">Power BI</h3>
+                    <p class="certificate-issuer">Orange Digital Center</p>
+                </div>
+                <div class="certificate-card">
+                    <div class="certificate-icon">📜</div>
+                    <h3 class="certificate-title" data-i18n="certificates.uiuxFigma">UI/UX Design with Figma</h3>
+                    <p class="certificate-issuer">Orange Digital Center</p>
+                </div>
+                <div class="certificate-card">
+                    <div class="certificate-icon">📜</div>
+                    <h3 class="certificate-title">Flutter</h3>
+                    <p class="certificate-issuer">Orange Digital Center</p>
+                </div>
+                <div class="certificate-card">
+                    <div class="certificate-icon">🎓</div>
+                    <h3 class="certificate-title" data-i18n="certificates.iot">IoT Workshop</h3>
+                    <p class="certificate-issuer">IEEE GRSS Tunisia Chapter</p>
+                </div>
+                <div class="certificate-card">
+                    <div class="certificate-icon">🎓</div>
+                    <h3 class="certificate-title" data-i18n="certificates.cyber">Cyber Security Workshop</h3>
+                    <p class="certificate-issuer">IEEE</p>
+                </div>
+                <div class="certificate-card">
+                    <div class="certificate-icon">🏅</div>
+                    <h3 class="certificate-title" data-i18n="certificates.cloud">Cloud Learning Badges</h3>
+                    <p class="certificate-issuer">Microsoft Learn</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class="section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="quiz.title">Who Knows Our Class Best? Quiz 😂🎓</h2>
+            <div class="quiz-container">
+                <!-- Quiz Start Screen -->
+                <div class="quiz-screen" id="quizStart">
+                    <div class="quiz-intro">
+                        <h3 data-i18n="quiz.introTitle">Who Knows Our Class Best?</h3>
+                        <p data-i18n="quiz.introText">10 questions about your classmates — who knows them best?</p>
+                        <button class="btn btn-primary quiz-btn" id="startQuizBtn" data-i18n="quiz.start">Start Quiz</button>
+                    </div>
+                </div>
+
+                <!-- Quiz Question Screen -->
+                <div class="quiz-screen hidden" id="quizQuestion">
+                    <div class="quiz-header">
+                        <div class="quiz-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="progressFill"></div>
+                            </div>
+                            <div class="quiz-timer">
+                                <div class="timer-bar">
+                                    <div class="timer-fill" id="timerFill"></div>
+                                </div>
+                                <span class="timer-text" id="quizTimerText">20</span>
+                            </div>
+                            <span class="question-counter" id="questionCounter">Question 1 of 10</span>
+                        </div>
+                    </div>
+                    <div class="quiz-question">
+                        <h3 class="question-text" id="questionText"></h3>
+                        <div class="answers-list" id="answersList"></div>
+                    </div>
+                    <button class="btn btn-primary quiz-btn" id="nextQuestionBtn" disabled data-i18n="quiz.next">Next Question</button>
+                </div>
+
+                <!-- Quiz Result Screen -->
+                <div class="quiz-screen hidden" id="quizResult">
+                    <div class="quiz-result">
+                        <div class="result-icon" id="resultIcon">🎉</div>
+                        <h3 class="result-title" data-i18n="quiz.completedTitle">Quiz Completed!</h3>
+                        <p class="result-score"><span data-i18n="quiz.yourScore">Your Score:</span> <span id="finalScore">0</span> <span data-i18n="quiz.points">points</span></p>
+                        <p class="result-percentage"><span data-i18n="quiz.percentage">Percentage:</span> <span id="finalPercentage">0</span>%</p>
+                        <p class="result-message" id="resultMessage"></p>
+                        <button class="btn btn-primary quiz-btn" id="restartQuizBtn" data-i18n="quiz.restart">Restart Quiz</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title" data-i18n="contact.title">Contact Me</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3 data-i18n="contact.getInTouch">Get in Touch</h3>
+                    <p data-i18n="contact.intro">I'm currently looking for internship opportunities. Feel free to reach out!</p>
+                    <div class="contact-links">
+                        <a href="mailto:fatma.kmiha.ing@gmail.com" class="contact-link">
+                            <span class="contact-icon">📧</span>
+                            <span data-i18n="contact.email">fatma.kmiha.ing@gmail.com</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/fatma-kmiha/" target="_blank" class="contact-link">
+                            <span class="contact-icon">💼</span>
+                            <span data-i18n="contact.linkedin">LinkedIn Profile</span>
+                        </a>
+                        <a href="https://github.com/fatmakmiha" target="_blank" class="contact-link">
+                            <span class="contact-icon">🐙</span>
+                            <span data-i18n="contact.github">GitHub Profile</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name" data-i18n="contact.name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                            <span class="error-message" id="nameError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" data-i18n="contact.emailLabel">Email</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-message" id="emailError"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" data-i18n="contact.message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                            <span class="error-message" id="messageError"></span>
+                        </div>
+                        <button type="submit" class="btn btn-primary" data-i18n="contact.send">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p data-i18n="footer.rights">&copy; 2026 Fatma Kmiha. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top" data-i18n-aria-label="common.backToTop">
+        ↑
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

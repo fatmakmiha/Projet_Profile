@@ -1,0 +1,139 @@
+/* ============================================
+   Detail Page (shared)
+   ============================================ */
+
+.detail-hero {
+    padding: 120px 20px 30px;
+}
+
+.detail-header {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.detail-company {
+    color: var(--secondary);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.detail-role {
+    font-size: 2.4rem;
+    color: var(--primary);
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+body.dark-mode .detail-role {
+    color: var(--primary);
+}
+
+.detail-date {
+    color: var(--text-light);
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.detail-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.detail-block {
+    padding: 30px 20px;
+}
+
+.detail-block .container {
+    max-width: 900px;
+}
+
+.detail-block h2 {
+    font-size: 1.8rem;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+body.dark-mode .detail-block h2 {
+    color: var(--primary);
+}
+
+.detail-text {
+    color: var(--text-light);
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.detail-hint {
+    margin-top: 20px;
+    font-size: 0.95rem;
+}
+
+.detail-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 0;
+}
+
+.detail-list li {
+    background: var(--white);
+    padding: 18px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px var(--shadow);
+    color: var(--text-light);
+    line-height: 1.6;
+}
+
+body.dark-mode .detail-list li {
+    background: #2A1218;
+}
+
+.detail-links li {
+    padding: 0;
+}
+
+.detail-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 18px 20px;
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.detail-link:hover {
+    color: var(--secondary);
+    transform: translateX(5px);
+}
+
+.detail-actions {
+    padding: 20px 20px 80px;
+}
+
+.detail-actions .container {
+    max-width: 900px;
+}
+
+.detail-back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .detail-role {
+        font-size: 1.9rem;
+    }
+
+    .detail-hero {
+        padding-top: 110px;
+    }
+}
