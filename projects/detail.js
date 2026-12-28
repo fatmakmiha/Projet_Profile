@@ -8,6 +8,8 @@ const ui = {
         about: "About the project",
         features: "Key features",
         links: "Project links",
+        liveDemo: "Live demo",
+        openSite: "Open the site",
         footer: "© 2026 Fatma Kmiha. All rights reserved.",
         toggleTheme: "Toggle dark mode"
     },
@@ -16,6 +18,8 @@ const ui = {
         about: "À propos du projet",
         features: "Fonctionnalités clés",
         links: "Liens du projet",
+        liveDemo: "Aperçu du site",
+        openSite: "Ouvrir le site",
         footer: "© 2026 Fatma Kmiha. Tous droits réservés.",
         toggleTheme: "Basculer le mode sombre"
     }
@@ -60,7 +64,8 @@ const projects = {
             links: [
                 { label: "Dépôt GitHub", url: "https://github.com/fatmakmiha/travelagency" }
             ]
-        }
+        },
+        siteUrl: "" // TODO: remplacer par l'URL Netlify du site (ex: https://travel-agency.netlify.app)
     },
     memorycraft: {
         en: {
@@ -96,7 +101,8 @@ const projects = {
             links: [
                 { label: "Dépôt GitHub", url: "https://github.com/fatmakmiha/MemoryCraft" }
             ]
-        }
+        },
+        siteUrl: "https://memory-craft.netlify.app/"
     },
     "wedding-app": {
         en: {
@@ -134,7 +140,8 @@ const projects = {
             links: [
                 { label: "Dépôt GitHub", url: "https://github.com/fatmakmiha/Projet-Wedding-App" }
             ]
-        }
+        },
+        siteUrl: "" // TODO: remplacer par l'URL Netlify du site
     }
 };
 
@@ -195,6 +202,22 @@ function render() {
                 </ul>
             </div>
         </section>
+
+        ${project.siteUrl ? `
+        <section class="detail-block">
+            <div class="container">
+                <h2>${common.liveDemo}</h2>
+                <div class="site-preview">
+                    <iframe src="${project.siteUrl}" title="${data.title}" loading="lazy"></iframe>
+                </div>
+                <p class="detail-text">
+                    <a href="${project.siteUrl}" target="_blank" rel="noopener noreferrer" class="detail-link">
+                        🔗 ${common.openSite}
+                    </a>
+                </p>
+            </div>
+        </section>
+        ` : ''}
 
         <section class="detail-block">
             <div class="container">

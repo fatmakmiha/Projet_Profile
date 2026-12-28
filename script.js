@@ -62,32 +62,32 @@ const quizQuestions = {
         },
         {
             question: "Who skipped class the most? 😂",
-            answers: ["Tasnim", "Farah Mkaouer", "Mohamed Ozghan Kaya", "Yasmine Ellouze"],
+            answers: ["Tasnim Yaich", "Farah Mkaouer", "Mohamed Ozghan Kaya", "Yasmine Ellouze"],
             correct: 2
         },
         {
             question: "Who played the role of « Nader on screen »?",
-            answers: ["Balkis", "Mohamed Ozghan Kaya", "Chedi", "Tasnim"],
+            answers: ["Balkis Hajlewi", "Mohamed Ozghan Kaya", "Chedi", "Tasnim Yaich"],
             correct: 1
         },
         {
             question: "Who is the quietest boy in class?",
-            answers: ["Fatma", "Chedi", "Farah Mkaouer", "Yasmine Ellouze"],
+            answers: ["fatma kmiha", "Chedi", "Farah Mkaouer", "Yasmine Ellouze"],
             correct: 1
         },
         {
             question: "Who is the quietest girl in class?",
-            answers: ["Balkis", "Tasnim", "Fatma", "Farah Mkaouer"],
+            answers: ["Balkis Hajlewi", "Tasnim Yaich", "fatma kmiha", "Farah Mkaouer"],
             correct: 1
         },
         {
             question: "Who gets stressed the most in class? 😂",
-            answers: ["Mohamed Ozghan Kaya", "Fatma", "Chedi", "Balkis"],
+            answers: ["Mohamed Ozghan Kaya", "fatma kmiha", "Chedi", "Balkis Hajlewi"],
             correct: 1
         },
         {
             question: "Who always wants to organize programs to go eat? 🍕",
-            answers: ["Yasmine Ellouze", "Tasnim", "Farah", "Fatma"],
+            answers: ["Yasmine Ellouze", "Tasnim", "Farah", "fatma kmiha"],
             correct: 2
         },
         {
@@ -100,47 +100,47 @@ const quizQuestions = {
     fr: [
         {
             question: "Parmi vos amis, qui a l'expression culte « خلّوني في الإطار » ?",
-            answers: ["Balkis", "Yasmine Ellouze", "Fatma", "Chedi"],
+            answers: ["Balkis Hajlewi", "Yasmine Ellouze", "fatma kmiha", "Chedi"],
             correct: 0
         },
         {
             question: "Qui dit souvent « Ya monsieur, bich ta3tina +1 ? »",
-            answers: ["Fatma", "Yasmine Ellouze", "Tasnim", "Farah"],
+            answers: ["fatma kmiha", "Yasmine Ellouze", "Tasnim Yaich", "Farah Mkaouer"],
             correct: 1
         },
         {
             question: "Qui arrive le premier à l'IIT ?",
-            answers: ["Chedi", "Fatma", "Balkis", "Mohamed Ozghan Kaya"],
+            answers: ["Chedi ", "fatma kmiha", "Balkis Hajlewi", "Mohamed Ozghan Kaya"],
             correct: 1
         },
         {
             question: "Chkoun akther we7id chmeyti fil classe ? 😂",
-            answers: ["Tasnim", "Farah", "Mohamed Ozghan Kaya", "Yasmine Ellouze"],
+            answers: ["Tasnim Yaich", "Farah Mkaouer", "Mohamed Ozghan Kaya", "Yasmine Ellouze"],
             correct: 2
         },
         {
             question: "Qui a joué le rôle de « Nader à l'écran » ?",
-            answers: ["Balkis", "Mohamed Ozghan Kaya", "Chedi", "Tasnim"],
+            answers: ["Balkis Hajlewi", "Mohamed Ozghan Kaya", "Chedi", "Tasnim Yaich"],
             correct: 1
         },
         {
             question: "Qui est le garçon le plus silencieux de la classe ?",
-            answers: ["Fatma", "Chedi", "Farah", "Yasmine Ellouze"],
+            answers: ["fatma kmiha", "Chedi", "Farah Mkaouer", "Yasmine Ellouze"],
             correct: 1
         },
         {
             question: "Qui est la fille la plus silencieuse de la classe ?",
-            answers: ["Balkis", "Tasnim", "Fatma", "Farah"],
+            answers: ["Balkis Hajlewi", "Tasnim Yaich", "fatma kmiha", "Farah Mkaouer"],
             correct: 1
         },
         {
             question: "Chkoun akther we7id yetnerviza fil classe ? 😂",
-            answers: ["Mohamed Ozghan Kaya", "Fatma", "Chedi", "Balkis"],
+            answers: ["Mohamed Ozghan Kaya", "fatma kmiha", "Chedi", "Balkis Hajlewi"],
             correct: 1
         },
         {
             question: "Qui veut toujours organiser des programmes pour aller manger ? 🍕",
-            answers: ["Yasmine Ellouze", "Tasnim", "Farah", "Fatma"],
+            answers: ["Yasmine Ellouze", "Tasnim Yaich", "Farah Mkaouar", "fatma kmiha"],
             correct: 2
         },
         {

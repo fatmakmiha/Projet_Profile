@@ -1,0 +1,162 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[french]{babel}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{array}
+
+\geometry{margin=2.5cm}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue!60!black,
+    urlcolor=blue!60!black
+}
+
+\lstset{
+    basicstyle=\ttfamily\small,
+    frame=single,
+    breaklines=true,
+    columns=fullflexible
+}
+
+\title{Rapport de Projet : Site Portfolio Personnel}
+\author{Fatma Kmiha}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\section{Introduction}
+
+Ce document présente le site portfolio personnel développé pour Fatma Kmiha, étudiante en Ingénierie Informatique et Junior Full Stack Developer. Le site est un portfolio one-page interactif construit en \textbf{HTML5, CSS3 et JavaScript natif} (sans framework), présentant les informations personnelles, les compétences, les projets, l'expérience professionnelle, les certificats, un quiz amusant et un formulaire de contact.
+
+\section{Arborescence du projet}
+
+\begin{lstlisting}
+projet_cv/
+|-- index.html            # Page principale : toutes les sections du portfolio
+|-- style.css             # Feuille de style principale (thème, layout, animations)
+|-- script.js             # Interactivité : thème, langue, menu, quiz, formulaire
+|-- detail.css            # Styles partagés par les pages de détail
+|
+|-- experiences/
+|   |-- detail.html       # Page de détail d'une expérience (stage)
+|   |-- detail.js         # Contenu des expériences + liens GitHub
+|   +-- screenshots/      # Captures d'écran (Karray, etc.)
+|
+|-- projects/
+|   |-- detail.html       # Page de détail d'un projet
+|   +-- detail.js         # Contenu des projets + liens GitHub
+|
+|-- assets/
+|   |-- cv.pdf            # CV téléchargeable
+|   |-- logo.png / logo.svg   # Logo dans la barre de navigation
+|   |-- profile.jpg       # Photo de profil principale
+|   |-- profile1.jpeg, profile3.jpeg, profile4.jpeg  # Photos galerie hero
+|
++-- README.md             # Documentation du projet
+\end{lstlisting}
+
+\section{Description des parties de la page}
+
+La page principale \texttt{index.html} est une page unique (one-page) composée des sections suivantes, accessibles via la barre de navigation avec défilement fluide (\emph{smooth scrolling}) :
+
+\begin{enumerate}
+    \item \textbf{Barre de navigation (\texttt{nav})} : logo, liens vers toutes les sections (Home, About, Skills, Projects, Education, Experience, Certificates, Quiz, Contact), boutons de changement de langue FR/EN, bouton de bascule thème clair/sombre, et menu hamburger pour mobile.
+
+    \item \textbf{Section Hero / Accueil} : présentation de Fatma Kmiha, titre "Computer Engineering Student \& Junior Developer", description courte, boutons \emph{Download CV} et \emph{Contact Me}, galerie de photos de profil avec badges et miniatures, et formes flottantes décoratives.
+
+    \item \textbf{Section About} : présentation académique (IIT, ISET Sfax), parcours et paragraphes de motivation, plus une grille de cartes \emph{Areas of Interest} (Web, Mobile, UI/UX, Power BI, IA, Full Stack).
+
+    \item \textbf{Section Skills} : compétences techniques classées en 5 catégories : langages de programmation (JavaScript, Java, Python, C, C\#, PHP, PL/SQL), développement web (React, Next.js, Node.js...), mobile (React Native, Flutter, Android), bases de données (MySQL, Firebase, Power BI, Big Data) et outils (Git, GitHub, Figma...).
+
+    \item \textbf{Section Projects} : 3 cartes projets cliquables menant vers des pages de détail :
+    \begin{itemize}
+        \item \textbf{Travel Agency} : application mobile de réservation de voyages (Flutter, Firebase).
+        \item \textbf{MemoryCraft} : site vitrine VR/4D pour capturer des souvenirs (React).
+        \item \textbf{Wedding App} : plateforme de planification de mariage (React.js, Next.js, MySQL, Django).
+    \end{itemize}
+
+    \item \textbf{Section Education} : frise chronologique (timeline) avec le diplôme d'ingénieur IIT, la licence ISET Sfax et le baccalauréat en mathématiques.
+
+    \item \textbf{Section Experience} : 3 cartes d'expériences cliquables menant vers des pages de détail :
+    \begin{itemize}
+        \item \textbf{KARRAY GROUP} : stage de projet de fin d'études — application mobile TQM Performance (React Native, REST API, AsyncStorage, Agile/XP).
+        \item \textbf{3T} : stage développement mobile — application passerelle avec authentification Firebase (React Native CLI, Firestore, EmailJS).
+        \item \textbf{3T} : stage développement web — site statique d'association étudiante (HTML, CSS, PHP).
+    \end{itemize}
+
+    \item \textbf{Section Certificates} : grille de 9 certificats et ateliers (freeCodeCamp, Athena Global, Orange Digital Center, IEEE, Microsoft Learn).
+
+    \item \textbf{Section Quiz} : quiz interactif \og Who Knows Our Class Best? \fg — 10 questions sur la classe avec chronomètre de 20 secondes, barre de progression, réponses colorées style Kahoot, écran de résultat avec score et pourcentage, et bouton de redémarrage.
+
+    \item \textbf{Section Contact} : informations de contact (email, LinkedIn, GitHub) et formulaire avec validation JavaScript (nom, email, message).
+
+    \item \textbf{Footer} : copyright.
+
+    \item \textbf{Bouton Back to Top} : retour rapide en haut de page.
+\end{enumerate}
+
+\section{Pages de détail}
+
+Les cartes \emph{Projects} et \emph{Experience} de la page principale sont des liens vers deux pages de détail distinctes, paramétrées par une requête GET dans l'URL :
+
+\begin{itemize}
+    \item \texttt{projects/detail.html?project=<slug>} : affiche la description complète, les fonctionnalités et les liens GitHub du projet, chargés dynamiquement depuis \texttt{projects/detail.js}.
+    \item \texttt{experiences/detail.html?stage=<slug>} : même principe pour les stages, avec contenu et captures d'écran depuis \texttt{experiences/detail.js} et \texttt{experiences/screenshots/}.
+\end{itemize}
+
+Le style de ces pages est mutualisé dans \texttt{detail.css}.
+
+\section{Fonctionnalités JavaScript}
+
+\texttt{script.js} implémente toute l'interactivité sans framework :
+
+\begin{itemize}
+    \item Bascule thème clair/sombre avec \textbf{persistance via localStorage}.
+    \item Bascule de langue FR/EN avec persistance (attributs \texttt{data-i18n} dans le HTML).
+    \item Menu hamburger pour mobile.
+    \item Défilement fluide vers les ancres de navigation.
+    \item Logique complète du quiz (10 questions, chronomètre, score).
+    \item Validation du formulaire de contact.
+    \item Animations d'apparition (fade-in) et bouton retour en haut.
+\end{itemize}
+
+\section{Technologies utilisées}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{ll}
+\toprule
+\textbf{Technologie} & \textbf{Usage} \\
+\midrule
+HTML5 & Structure sémantique des pages \\
+CSS3 & Mise en page Flexbox/Grid, variables CSS, animations, responsive \\
+JavaScript (ES6) & Interactivité, quiz, thème, i18n, validation \\
+localStorage & Persistance du thème et de la langue \\
+Git / GitHub & Gestion de versions et liens vers les projets \\
+\bottomrule
+\end{tabular}
+\caption{Technologies utilisées}
+\end{table}
+
+\section{Palette de couleurs}
+
+\begin{itemize}
+    \item Primaire : \texttt{\#7F1D1D} (Bordeaux)
+    \item Secondaire : \texttt{\#BE123C} (Cramoisi)
+    \item Fond : \texttt{\#FFF5F5} (Rose pâle)
+    \item Texte : \texttt{\#3B1F24} (Vin foncé)
+\end{itemize}
+
+\section{Conclusion}
+
+Le projet est un portfolio statique, responsive et accessible, entièrement en HTML/CSS/JavaScript natif. Il démontre les compétences front-end (mise en page moderne, animations, design responsive, internationalisation, interactivité) ainsi que la capacité à structurer un site multi-pages avec routage par paramètres d'URL.
+
+\end{document}
